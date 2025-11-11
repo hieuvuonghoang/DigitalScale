@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalScale", "UI\DigitalScale.csproj", "{FB09E71A-CD52-473A-B208-28968F0CC347}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{CCB104EA-7975-4AF8-8251-93C6A0D8CB6C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Base", "Base", "{A6F68859-F90E-48A6-98D9-56F29F1CE536}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlugInBase", "PlugInBase\PlugInBase.csproj", "{CBFB1FAC-57E2-4A86-A9D0-3C31CB1BF927}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Implement", "Implement", "{C76130F7-79DD-4BF4-88BD-7A9207D9D888}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AmCellsDRS", "PlugInImplement\AmCellsDRSCommand\AmCellsDRS.csproj", "{0E2E5AC7-8F46-4664-BBA9-E4C07A3259E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MettlerToledo", "PlugInImplement\MettlerToledo\MettlerToledo.csproj", "{2CF7B840-5F86-4165-813B-2732FE85B5BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB09E71A-CD52-473A-B208-28968F0CC347}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB09E71A-CD52-473A-B208-28968F0CC347}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB09E71A-CD52-473A-B208-28968F0CC347}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB09E71A-CD52-473A-B208-28968F0CC347}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBFB1FAC-57E2-4A86-A9D0-3C31CB1BF927}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBFB1FAC-57E2-4A86-A9D0-3C31CB1BF927}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBFB1FAC-57E2-4A86-A9D0-3C31CB1BF927}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBFB1FAC-57E2-4A86-A9D0-3C31CB1BF927}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E2E5AC7-8F46-4664-BBA9-E4C07A3259E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E2E5AC7-8F46-4664-BBA9-E4C07A3259E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E2E5AC7-8F46-4664-BBA9-E4C07A3259E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E2E5AC7-8F46-4664-BBA9-E4C07A3259E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CF7B840-5F86-4165-813B-2732FE85B5BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CF7B840-5F86-4165-813B-2732FE85B5BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CF7B840-5F86-4165-813B-2732FE85B5BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CF7B840-5F86-4165-813B-2732FE85B5BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FB09E71A-CD52-473A-B208-28968F0CC347} = {CCB104EA-7975-4AF8-8251-93C6A0D8CB6C}
+		{CBFB1FAC-57E2-4A86-A9D0-3C31CB1BF927} = {A6F68859-F90E-48A6-98D9-56F29F1CE536}
+		{0E2E5AC7-8F46-4664-BBA9-E4C07A3259E0} = {C76130F7-79DD-4BF4-88BD-7A9207D9D888}
+		{2CF7B840-5F86-4165-813B-2732FE85B5BA} = {C76130F7-79DD-4BF4-88BD-7A9207D9D888}
+	EndGlobalSection
+EndGlobal
